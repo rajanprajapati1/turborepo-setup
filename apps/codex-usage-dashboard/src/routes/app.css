@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+:global(*) {
+  box-sizing: border-box;
+}
+
+:global(body) {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Nunito', 'Poppins', 'Montserrat', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(91, 126, 255, 0.15), transparent 35%),
+    radial-gradient(circle at 88% 8%, rgba(0, 198, 255, 0.12), transparent 28%),
+    linear-gradient(165deg, #edf4ff 0%, #f6f9ff 45%, #eef7ff 100%);
+  color: #13233a;
+}
+
+:global(a) {
+  color: inherit;
+}

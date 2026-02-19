@@ -1,0 +1,24 @@
+{
+  "name": "muti-pro",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "dev:next": "npm run dev -w @repo/next-app",
+    "dev:svelte": "npm run dev -w @repo/svelte-app",
+    "dev:vite": "npm run dev -w @repo/vite-app",
+    "dev:preact": "npm run dev -w @repo/preact-app",
+    "dev:solid": "npm run dev -w @repo/solid-app",
+    "dev:codex": "npm run dev -w @repo/codex-usage-dashboard"
+  },
+  "devDependencies": {
+    "turbo": "^2.1.3"
+  },
+  "packageManager": "npm@10.0.0"
+}
